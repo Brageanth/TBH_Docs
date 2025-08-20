@@ -9,10 +9,10 @@ Instead of just reading headlines, users can explore what is verifiable, what is
 ## 📂 Documentation Structure
 
 - [**Overview**](./overview.md) → What the project is about and the problem it solves.
-- [**Roadmap**](./roadmap.md) → Planned features and milestones.
 - [**Vision**](./vision.md) → Strategic statement of purpose.
 - [**Competitors**](./competitors.md) → Similar products in the market.
 - [**Tech Stack**](./tech-stack.md) → Technologies and tools powering the solution.
+- [**Naming**](./naming.md) → Name selection process and criteria.
 
 ---
 
