@@ -1,6 +1,6 @@
 # ⚙️ Tech Stack
 
-This document outlines the technologies chosen to power **Truth Behind Headlines**.  
+This document outlines the technologies chosen to power **TBH: Inside the Lines**.  
 The stack is designed to balance **scalability, developer efficiency, offline-first capabilities, and strong AI/ML integration**.
 
 ---

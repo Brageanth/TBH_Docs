@@ -1,6 +1,6 @@
 # 📰 Project Documentation
 
-Welcome to the documentation of **Truth Behind Headlines**, a full-stack web application that aggregates news from multiple sources, cross-analyzes them using AI, and provides users with the most **objective, bias-detected version** of events.
+Welcome to the documentation of **TBH: Inside the Lines**, a full-stack web application that aggregates news from multiple sources, cross-analyzes them using AI, and provides users with the most **objective, bias-detected version** of events.
 
 Instead of just reading headlines, users can explore what is verifiable, what is exaggerated, and what may be misinformation — all visualized with **interactive credibility maps**.
 

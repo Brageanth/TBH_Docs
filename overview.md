@@ -13,7 +13,7 @@ There is no simple way for the average user to see **what different sources agre
 
 ## 💡 Solution
 
-**Truth Behind Headlines** is a full-stack web application designed to help users navigate today’s overwhelming flow of information. It aggregates news from multiple sources, analyzes them using AI, and presents a clearer picture of events by highlighting what is consistent across outlets, what differs, and where potential bias may exist.
+**TBH: Inside the Lines** is a full-stack web application designed to help users navigate today’s overwhelming flow of information. It aggregates news from multiple sources, analyzes them using AI, and presents a clearer picture of events by highlighting what is consistent across outlets, what differs, and where potential bias may exist.
 
 Instead of scrolling through fragmented headlines, users can explore stories through **interactive credibility maps** that reveal relationships between sources and narratives.
 
